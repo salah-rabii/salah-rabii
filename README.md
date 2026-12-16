@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:00d4ff&height=230&section=header&text=Salah%20Eddine%20Rabii&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20Science%20%26%20AI%20Master's%20Student&descAlignY=58&descSize=18" alt="Salah Eddine Rabii" />
+
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=00D4FF&center=true&vCenter=true&width=650&lines=AI+Engineer+Enthusiast+%F0%9F%A4%96;Building+Multi-Agent+AI+Systems;RAG+%7C+LangChain+%7C+LangGraph;Turning+ideas+into+intelligent+apps+%E2%9A%A1" alt="Typing animation" />
 
