@@ -69,9 +69,7 @@ class SalahEddine:
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=salah-rabii&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=salah-rabii&theme=tokyo-night&hide_border=true&area=true" alt="Activity graph" />
-</p>
+
 
 ## 🐍 Contribution Snake
 
