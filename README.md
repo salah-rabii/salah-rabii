@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=salah-eddine-rabii&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views">
+  <img src="https://komarev.com/ghpvc/?username=salah-rabii&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views">
   <img src="https://img.shields.io/github/followers/salah-rabii?label=Followers&style=flat&logo=github" alt="Followers">
   <img src="https://img.shields.io/badge/STATUS-ONLINE-00D9FF?style=flat&labelColor=555555" alt="Status">
   <img src="https://img.shields.io/badge/MINDSET-ALWAYS%20LEARNING-7C3AED?style=flat&labelColor=555555" alt="Always Learning">
