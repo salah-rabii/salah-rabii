@@ -14,7 +14,7 @@
 
 ---
 # 👨‍💻 About Me
-## Salah Rabii
+## Salah Eddine Rabii
 
 **Data Science & AI Master's Student**
 
